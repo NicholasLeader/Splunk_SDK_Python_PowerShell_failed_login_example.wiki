@@ -1,0 +1,1 @@
+This is a POC of leveraging the Splunk SDK via a Python script, and launching via PowerShell.
